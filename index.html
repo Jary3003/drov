@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drove Soport - Mantenimiento Tecnológico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- EFECTO DE LUZ DE FONDO -->
+    <div class="ambient-radial"></div>
+
+    <div class="container">
+        
+        <!-- SECCIÓN: PRESENTACIÓN ANIMADA -->
+        <section class="about-section">
+            <div class="about-tag">Presentación</div>
+            <h2>Quiénes Somos y a Qué nos Dedicamos</h2>
+            <div class="about-content">
+                <p>En <strong>Drove Soport</strong> somos un equipo especializado en el <strong>mantenimiento, optimización y restauración de sistemas computacionales</strong>. Nos dedicamos a devolverle la velocidad, estabilidad y seguridad total a tus equipos informáticos, prolongando su vida útil mediante procesos técnicos meticulosos.</p>
+                <p style="margin-top: 12px;">Creemos en el minimalismo, la honestidad técnica y la transparencia absoluta: diagnosticamos con precisión, eliminamos fallos críticos y configuramos infraestructuras de software eficientes para que trabajes o juegues sin interrupciones.</p>
+            </div>
+        </section>
+
+        <!-- TÍTULO DE PRECIOS -->
+        <div class="tarifas-header">
+            <h2>Nuestras Tarifas</h2>
+            <p>Soluciones de ingeniería de software y hardware bajo presupuestos claros y definitivos.</p>
+        </div>
+
+        <!-- REJILLA DE SERVICIOS (MONOCROMÁTICA) -->
+        <main class="grid-servicios">
+            
+            <!-- Revisión -->
+            <div class="card">
+                <div>
+                    <h3>Revisión</h3>
+                    <div class="price"><span>Q</span>50</div>
+                </div>
+                <div class="card-body">
+                    <p>Diagnóstico inicial exhaustivo en hardware y software para dictaminar el estado operativo y fallos precisos en el equipo.</p>
+                </div>
+            </div>
+
+            <!-- Preventivo -->
+            <div class="card featured">
+                <div class="badge">Recomendado</div>
+                <div>
+                    <h3>Mantenimiento Preventivo</h3>
+                    <div class="price"><span>Q</span>150</div>
+                </div>
+                <div class="card-body">
+                    <p>Optimización interna completa: remoción de polvo, calibración térmica de precisión, cambio de pasta disipadora y depuración profunda del sistema.</p>
+                </div>
+            </div>
+
+            <!-- Correctivo -->
+            <div class="card">
+                <div>
+                    <h3>Mantenimiento Correctivo</h3>
+                    <div class="price"><span>Q</span>250</div>
+                </div>
+                <div class="card-body">
+                    <p>Resolución avanzada de errores lógicos, eliminación de brechas críticas de software, restauración del sistema operativo y optimización de velocidad.</p>
+                </div>
+            </div>
+
+            <!-- Correctivo + Software -->
+            <div class="card">
+                <div>
+                    <h3>Correctivo Completo</h3>
+                    <div class="price"><span>Q</span>400</div>
+                </div>
+                <div class="card-body">
+                    <p>Mantenimiento correctivo profundo acompañado de la instalación de la suite oficial Office y protección antivirus perimetral activa.</p>
+                </div>
+            </div>
+
+            <!-- Cambio de Pieza -->
+            <div class="card full-width">
+                <div class="card-body">
+                    <h3>Correctivo con Cambio de Pieza</h3>
+                    <p>Sustitución e instalación modular de componentes de hardware críticos (módulos NVMe, teclados, displays, ventiladores o baterías). 
+                    <span class="note">*El costo final se calcula bajo presupuesto según el modelo del equipo y el valor de mercado del repuesto.</span></p>
+                </div>
+                <div class="price"><span>Q</span>500 - 1,700</div>
+            </div>
+
+        </main>
+
+        <!-- SECCIÓN DE CONTACTO CON COPIADO AUTOMÁTICO -->
+        <section class="contacto-section">
+            <h2>¿Listo para optimizar tu equipo?</h2>
+            <p>Haz clic abajo para copiar nuestra dirección y escribirnos directamente. Respondemos de inmediato.</p>
+            
+            <div class="email-container" onclick="copyToClipboard()">
+                <a href="mailto:drovservices@gmail.com" class="email-text" onclick="event.stopPropagation();">drovservices@gmail.com</a>
+                <span class="tooltip" id="copyTooltip">¡Copiado!</span>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        function copyToClipboard() {
+            const email = "drovservices@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                const tooltip = document.getElementById("copyTooltip");
+                tooltip.style.opacity = "1";
+                tooltip.style.transform = "translateY(0)";
+                
+                setTimeout(() => {
+                    tooltip.style.opacity = "0";
+                    tooltip.style.transform = "translateY(-5px)";
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
